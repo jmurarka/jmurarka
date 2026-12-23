@@ -26,7 +26,7 @@ class Jhanvi:
 <code>Voice AI</code> <code>Interactive whiteboard</code>
 </td>
 <td width="50%" valign="top">
-<h3>KG-CARE</h3>
+<h3><a href="https://jmurarka.github.io/jhanvimurarka/publications/kg-care.html">KG-CARE ↗</a></h3>
 <p>A tutor that maps how concepts connect, then uses your answers to decide which prerequisite to revisit.</p>
 <code>Knowledge graphs</code> <code>Adaptive learning</code>
 </td>
