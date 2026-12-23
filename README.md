@@ -1,29 +1,42 @@
+<h1 align="center">Hi, I’m Jhanvi Murarka 👋</h1>
+<p align="center"><strong>Computer Science &amp; Data Science</strong> · Heritage Institute of Technology · Kolkata</p>
 <p align="center">
-  <img src="./workspace.png" alt="Hi, I’m Jhanvi!" width="100%">
-</p><p align="center">
-  <a href="https://jmurarka.github.io/jhanvimurarka/">Portfolio</a> 💜
-  <a href="https://www.linkedin.com/in/jhanvi-murarka/">LinkedIn</a> ·
-  <a href="https://huggingface.co/jmurarka">Hugging Face</a> ·
-  <a href="mailto:jhanvimurarka@gmail.com">Email</a>
-</p>I'm Jhanvi Murarka, a final-year Computer Science student specialising in Data Science at Heritage Institute of Technology, Kolkata.
+  <a href="https://jmurarka.github.io/jhanvimurarka/">Portfolio</a>　✦　<a href="https://huggingface.co/jmurarka">Hugging Face</a>　✦　<a href="https://www.linkedin.com/in/jhanvi-murarka/">LinkedIn</a>　✦　<a href="mailto:jhanvimurarka@gmail.com">Email</a>
+</p>
 
-My favourite way to read a paper is to try to reproduce it. I usually end up with a notebook full of questions, a few experiments running, and a cup of chai that's gone cold. ☕
-🪻 A question I'm working on
-If you leave a project today, should your AI assistant still be able to quote yesterday’s private meeting notes?
+<p>I build AI tutors and run experiments with small language models. My favourite part of reproducing a paper is getting to change one thing and see what happens.</p>
 
-I'm exploring how AI agents can check permissions when they retrieve memories, especially when old information also appears in summaries.
-🔬 From my research notebook
-From Noise to Diversity · Reproduction and experiments
+```python
+class Jhanvi:
+    currently_reading = "How AI agents store and retrieve memories"
+    research_question = "What should an agent forget when your access changes?"
+    usual_setup = ["a small model", "a Jupyter notebook", "masala chai"]
+```
 
-I tested how adding random embeddings affects Qwen2.5-Math-1.5B on 500 maths problems across five seeds. Then I asked whether the model could skip that step on some problems. My policy skipped it on 76 out of 500. The estimated accuracy difference was small and statistically inconclusive.
-🌷 Things I've built
-- Sahayak · A maths tutor that spots the first misstep on a digital whiteboard and gives a hint right where the student got stuck. You can ask questions aloud in five languages, including Hinglish.
-- KG-CARE · A conversational tutor that uses a knowledge graph to connect what a learner knows with what they need to practise next.
-- SākshyaChain · A digital evidence platform that lets authorised users search case files and trace who handled each piece of evidence.
-🧰 My toolkit
-What I’m doing	What I reach for
-Running experiments	Python, PyTorch, Transformers, scikit-learn
-Exploring data	R, pandas, NumPy, SQL
-Building apps	TypeScript, React, FastAPI, Docker
-Working with connected data	Neo4j, PostgreSQL, Supabase
-If you're reproducing an ML paper, building learning tools, or thinking about what AI should remember, I'd love to hear from you. 💌
+<h2>🔬 Latest experiment</h2>
+<p><strong><a href="https://huggingface.co/spaces/jmurarka/rsp-repro-2605.11936-results">From Noise to Diversity</a> · Can we tell when to skip adding noise?</strong></p>
+<p>I reproduced a study on random embeddings using Qwen2.5-Math-1.5B, then tested a rule for deciding when to skip them. It skipped 76 of 500 problems. The change in accuracy was too small to draw a firm conclusion.</p>
+
+<h2>🪴 Selected builds</h2>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/jmurarka/Sahayak">Sahayak ↗</a></h3>
+<p>Ask a maths question in Hinglish while you write. The tutor marks the first step that went wrong and gives you a hint.</p>
+<code>Voice AI</code> <code>Interactive whiteboard</code>
+</td>
+<td width="50%" valign="top">
+<h3>KG-CARE</h3>
+<p>A tutor that maps how concepts connect, then uses your answers to decide which prerequisite to revisit.</p>
+<code>Knowledge graphs</code> <code>Adaptive learning</code>
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>🧰 Tools I use</strong></summary>
+<p><strong>Experiments</strong> · Python, R, PyTorch, Transformers, scikit-learn, pandas</p>
+<p><strong>Applications</strong> · React, TypeScript, FastAPI, PostgreSQL, Neo4j, Docker</p>
+</details>
+
+<p align="center"><em>Reproducing a paper or building an AI tutor? <a href="mailto:jhanvimurarka@gmail.com">Let’s compare notes.</a></em></p>
